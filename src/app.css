@@ -1,0 +1,36 @@
+/* Global CSS variables for AxelBase Cobalt Theme */
+:root {
+    --cobalt-primary: #1E213D;
+    --cobalt-light: #2a2f57;
+    --cobalt-accent: #3d447a;
+    --text-white: #ffffff;
+    --text-muted: #a5a9c1;
+    --bubbly-radius: 30px;
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    background-color: #f8f9fa;
+    color: var(--cobalt-primary);
+    margin: 0;
+    padding-top: 80px; /* Space for sticky nav */
+    padding-bottom: 70px; /* Space for fixed footer */
+    min-height: 100vh;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--cobalt-primary);
+    border-radius: 10px;
+}
